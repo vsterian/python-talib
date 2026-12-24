@@ -38,7 +38,7 @@ typing_extensions
 tzdata==2022.7
 tzlocal==4.2
 ujson==5.7.0
-urllib3==1.26.14
+urllib3==2.8.0
 websocket-client==1.5.1
 websockets==10.4
 Werkzeug==2.2.3
