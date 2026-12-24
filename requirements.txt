@@ -26,7 +26,7 @@ Jinja2==3.1.2
 MarkupSafe==2.1.2
 multidict==6.0.4
 pycparser==2.21
-pycryptodome==3.17
+pycryptodome==3.19.1
 python-binance==1.0.17
 python-dateutil==2.8.2
 pytz==2022.7.1
